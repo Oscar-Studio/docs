@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-11-29">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-01">查看最新</Link>
 </div>
+
+## [2026-12-01](/changelog/2026-12-01)
+
+- ⚡ [军棋](/games/军棋)暗棋从空盘开始，支持拖放、点选摆棋与即时交换。
 
 ## [2026-11-29](/changelog/2026-11-29)
 
