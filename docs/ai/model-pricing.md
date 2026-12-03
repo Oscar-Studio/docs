@@ -36,6 +36,15 @@ description: AI Studio 对话模型的官方定价、缓存费用、输入模态
 - MiniMax M3 采用标准服务的 ≤512k 档，超过 512k 的分档在本站 20k 输入限制下不会触发。M3 和 M3.1 Flash 的对话请求使用官方 `max_completion_tokens` 字段。M3.1 Flash 始终开启推理，短答按较低思考强度请求。 [MiniMax 国内定价](https://platform.minimax.cn/docs/pricing/overview) · [对话补全与输入示例](https://platform.minimax.cn/docs/api-reference/text-chat-openai)
 - MiMo 使用国内实时推理费率。图片仍用 `image_url`，音频由 API 适配为 `input_audio`。对话用量里分别报告音频、图片和视频 token。 [MiMo 国内定价](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) · [图片](https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/multimodal-understanding/image-understanding) · [音频](https://mimo.mi.com/docs/en-US/quick-start/usage-guide/multimodal-understanding/audio-understanding) · [视频](https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/multimodal-understanding/video-understanding)
 
+## OpenCode 付费模型
+
+下表为 2026 年 12 月 3 日核验的公开价，单位为 **美元／百万 token**。本站按 **USD 1 = CNY 7.2** 换算成积分价。两个模型在 AI Studio 支持文本对话，深度思考开关切换高、低推理强度。 [OpenCode 定价](https://opencode.ai/docs/console/models/)
+
+| 模型 | 输入 | 输出 | 缓存读取 |
+| --- | ---: | ---: | ---: |
+| `gemini-4-hydrogen` | 1.50 | 7.50 | 0.075 |
+| `gemini-4-neon` | 3.00 | 15.00 | 0.15 |
+
 ## OpenRouter 付费模型
 
 单位为 **美元／百万 token**。输入、输出与缓存读价取自官方模型目录快照，本站按 **USD 1 = CNY 7.2** 换算成积分价。各路由的实际结算价与可用模态可能随端点变化。缓存写价格取自公布该费用的端点，「—」表示核验时未找到单列价格。 [模型目录](https://openrouter.ai/api/v1/models) · [官方字段说明](https://openrouter.ai/docs/api/api-reference/models/list-all-models-and-their-properties)
