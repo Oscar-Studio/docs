@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-03">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-04">查看最新</Link>
 </div>
+
+## [2026-12-04](/changelog/2026-12-04)
+
+- ⚡ [五子棋](/games/五子棋)的默认 AI 棋手升级为 XMove-Apex。
 
 ## [2026-12-03](/changelog/2026-12-03)
 
