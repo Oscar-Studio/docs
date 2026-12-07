@@ -21,6 +21,7 @@ import Link from '@docusaurus/Link';
 - ⚡ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)实时渲染思考过程里的 Markdown。
 - ✨ [Gemini 4 Hydrogen 和 4 Neon](/ai/model-pricing#opencode-付费模型)可读取图片和 MP3、WAV 音频。
 - 🐛 修复 [AI Studio 对话](https://ai.oscarstudio.cn/chat/)在思考阶段断开连接后误报服务重启的问题。
+- ⚡ [科学计算器](/teaching-tools/科学计算器)在移动端自动禁用键盘并显示闪烁光标，输入位置一目了然。
 
 ## [2026-12-04](/changelog/2026-12-04)
 
