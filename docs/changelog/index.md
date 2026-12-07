@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-07">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-08">查看最新</Link>
 </div>
+
+## [2026-12-08](/changelog/2026-12-08)
+
+- ⚡ [科学计算器](/teaching-tools/科学计算器)自动配对括号并实时预览，支持连续计算、记忆键和历史回填。
 
 ## [2026-12-07](/changelog/2026-12-07)
 
