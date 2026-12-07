@@ -13,8 +13,14 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-04">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-07">查看最新</Link>
 </div>
+
+## [2026-12-07](/changelog/2026-12-07)
+
+- ⚡ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)实时渲染思考过程里的 Markdown。
+- ✨ [Gemini 4 Hydrogen 和 4 Neon](/ai/model-pricing#opencode-付费模型)可读取图片和 MP3、WAV 音频。
+- 🐛 修复 [AI Studio 对话](https://ai.oscarstudio.cn/chat/)在思考阶段断开连接后误报服务重启的问题。
 
 ## [2026-12-04](/changelog/2026-12-04)
 

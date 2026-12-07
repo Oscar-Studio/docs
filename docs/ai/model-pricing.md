@@ -38,7 +38,7 @@ description: AI Studio 对话模型的官方定价、缓存费用、输入模态
 
 ## OpenCode 付费模型
 
-下表为 2026 年 12 月 3 日核验的公开价，单位为 **美元／百万 token**。本站按 **USD 1 = CNY 7.2** 换算成积分价。两个模型在 AI Studio 支持文本对话，深度思考开关切换高、低推理强度。 [OpenCode 定价](https://opencode.ai/docs/console/models/)
+下表为 2026 年 12 月 3 日核验的公开价，单位为 **美元／百万 token**。本站按 **USD 1 = CNY 7.2** 换算成积分价。两个模型在 AI Studio 支持文本、图片和 MP3、WAV 音频输入，深度思考开关切换高、低推理强度。 [OpenCode 定价](https://opencode.ai/docs/console/models/)
 
 | 模型 | 输入 | 输出 | 缓存读取 |
 | --- | ---: | ---: | ---: |
