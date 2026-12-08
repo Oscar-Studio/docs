@@ -18,6 +18,7 @@ import Link from '@docusaurus/Link';
 
 ## [2026-12-08](/changelog/2026-12-08)
 
+- ✨ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)支持关页后继续生成，重新打开同一对话即可续看流式输出。
 - ✨ [五子棋](/games/五子棋#局面评分)新增黑方视角的实时局面评分，落子和悔棋后自动更新。
 - ⚡ [科学计算器](/teaching-tools/科学计算器)自动配对括号并实时预览，支持连续计算、记忆键和历史回填。
 
