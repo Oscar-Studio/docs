@@ -18,7 +18,7 @@ import Link from '@docusaurus/Link';
 
 ## [2026-12-11](/changelog/2026-12-11)
 
-- ⚡ [AI Studio](/ai/AI%20Studio)更新首页、对话和语音合成界面，新增历史搜索和分组、模型搜索与音色弹窗，桌面侧栏可用同一个按钮收起或展开。
+- ⚡ [AI Studio](/ai/AI%20Studio)更新首页、对话和语音合成界面，新增历史搜索和分组、模型搜索与音色弹窗，桌面侧栏会记住收起或展开的状态。
 - ⚡ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)打开模型弹窗时定位当前模型，并优化多轮对话的上下文缓存。
 
 ## [2026-12-10](/changelog/2026-12-10)
