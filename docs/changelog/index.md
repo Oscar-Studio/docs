@@ -13,8 +13,13 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-10">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-11">查看最新</Link>
 </div>
+
+## [2026-12-11](/changelog/2026-12-11)
+
+- ⚡ [AI Studio](/ai/AI%20Studio)更新首页、对话和语音合成界面，新增历史搜索和分组、模型搜索与音色弹窗。
+- ⚡ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)打开模型弹窗时定位当前模型，并优化多轮对话的上下文缓存。
 
 ## [2026-12-10](/changelog/2026-12-10)
 
