@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-11">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-12">查看最新</Link>
 </div>
+
+## [2026-12-12](/changelog/2026-12-12)
+
+- ⚡ [正计时器](/teaching-tools/计时器)新增全屏投影、百分秒显示和分圈统计，可导出 CSV，误重置后可撤销。
 
 ## [2026-12-11](/changelog/2026-12-11)
 
