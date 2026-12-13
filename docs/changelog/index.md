@@ -18,6 +18,7 @@ import Link from '@docusaurus/Link';
 
 ## [2026-12-13](/changelog/2026-12-13)
 
+- ⚡ [军棋](/games/军棋)新增行棋动画、交战特效和回合提醒，橙色箭头标出对手上一手的路线。
 - ✨ [Oscar Studio 主站](https://oscarstudio.cn/)换上「灵感之环」，点击工作台上的小壳可让它缩回标志中。
 - ⚡ [教学](https://edu.oscarstudio.cn/)、[实用工具](https://tools.oscarstudio.cn/)和[游戏](https://games.oscarstudio.cn/)搜索无结果时可以一键清空搜索。
 - ✨ 小壳也会在 [AI 新对话](https://ai.oscarstudio.cn/chat/)、[反馈成功](https://api.oscarstudio.cn/feedback)和找不到页面时出现。
