@@ -13,8 +13,14 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-12">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-13">查看最新</Link>
 </div>
+
+## [2026-12-13](/changelog/2026-12-13)
+
+- ✨ [Oscar Studio 主站](https://oscarstudio.cn/)换上「灵感之环」，点击工作台上的小壳可让它缩回标志中。
+- ⚡ [教学](https://edu.oscarstudio.cn/)、[实用工具](https://tools.oscarstudio.cn/)和[游戏](https://games.oscarstudio.cn/)搜索无结果时可以一键清空搜索。
+- ✨ 小壳也会在 [AI 新对话](https://ai.oscarstudio.cn/chat/)、[反馈成功](https://api.oscarstudio.cn/feedback)和找不到页面时出现。
 
 ## [2026-12-12](/changelog/2026-12-12)
 

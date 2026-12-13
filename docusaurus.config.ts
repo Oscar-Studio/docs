@@ -5,7 +5,7 @@ import type * as Preset from '@docusaurus/preset-classic';
 const config: Config = {
   title: 'Oscar Studio',
   tagline: '教学工具 / 益智游戏 / AI',
-  favicon: 'favicon.ico',
+  favicon: 'spark.svg',
 
   future: {
     v4: true,
@@ -83,6 +83,7 @@ const config: Config = {
   ],
 
   themeConfig: {
+    image: 'img/share-koko.png',
     colorMode: {
       defaultMode: 'dark',
       disableSwitch: true,
@@ -92,8 +93,8 @@ const config: Config = {
       title: 'Oscar Studio',
       logo: {
         alt: 'Oscar Studio',
-        src: 'img/logo.png',
-        srcDark: 'img/logo.png',
+        src: 'spark.svg',
+        srcDark: 'spark-dark.svg',
         height: 32,
       },
       hideOnScroll: false,
