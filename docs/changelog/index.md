@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-15">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-19">查看最新</Link>
 </div>
+
+## [2026-12-19](/changelog/2026-12-19)
+
+- ⚡ [AI Studio 对话](https://ai.oscarstudio.cn/chat/)语音输入底层转写模型升级为 MAI-Transcribe 2.5，识别更准，使用方式不变。
 
 ## [2026-12-15](/changelog/2026-12-15)
 

@@ -101,7 +101,7 @@ Qwen3.8 27B 免费版的资料页仍可访问，实查模型目录无该 ID，�
 
 | 模型 | 输入 → 输出 | 官网上游价格 |
 | --- | --- | --- |
-| [MAI-Transcribe 2](https://openrouter.ai/microsoft/mai-transcribe-2) | 音频 → 文本 | $0.10／音频小时 |
+| [MAI-Transcribe 2.5](https://openrouter.ai/microsoft/mai-transcribe-2.5) | 音频 → 文本 | $0.10／音频小时 |
 | [Eleven v4 Turbo](https://openrouter.ai/elevenlabs/eleven-v4-turbo) | 文本 → 音频 | $40／百万字符 |
 | [MiMo V2.5 TTS 系列](https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go) | 文本合成、参考音频克隆、文本音色设计 → 音频 | 限时免费 |
 | [Qwen3 Embedding 8B](https://openrouter.ai/qwen/qwen3-embedding-8b) | 文本 → 向量 | $0.01／百万输入 token |
