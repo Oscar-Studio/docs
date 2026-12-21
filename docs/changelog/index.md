@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-19">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-21">查看最新</Link>
 </div>
+
+## [2026-12-21](/changelog/2026-12-21)
+
+- ✨ [北岬 · 海岸时钟](https://clock.oscarstudio.cn/)上线，可自定义时钟字体、海岸天色、天气和环境音。
 
 ## [2026-12-19](/changelog/2026-12-19)
 
