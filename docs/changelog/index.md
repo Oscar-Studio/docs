@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-21">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-23">查看最新</Link>
 </div>
+
+## [2026-12-23](/changelog/2026-12-23)
+
+- ✨ [北岬 · 海岸时钟](https://clock.oscarstudio.cn/)参考 macOS 锁屏重绘六款字形，可用「12」对比笔画细节。
 
 ## [2026-12-21](/changelog/2026-12-21)
 
