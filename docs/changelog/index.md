@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-30">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-31">查看最新</Link>
 </div>
+
+## [2026-12-31](/changelog/2026-12-31)
+
+- ✨ [单位转换器](https://tools.oscarstudio.cn/unit-converter/)支持货币、时间、面积、长度等 18 类换算，可双向输入、搜索单位、调整精度并复制结果。
 
 ## [2026-12-30](/changelog/2026-12-30)
 
