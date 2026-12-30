@@ -13,8 +13,14 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-23">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2026-12-30">查看最新</Link>
 </div>
+
+## [2026-12-30](/changelog/2026-12-30)
+
+- 🐛 [电路画板](https://edu.oscarstudio.cn/%E7%94%B5%E8%B7%AF%E7%94%BB%E6%9D%BF/)所有导线统一为红色，修复深色模式下黑线及文字标签看不清的问题。
+- ✨ 电路图改为教材式矩形主回路、并联支路上下对齐，未闭合或复杂拓扑也支持一键转换，两种视图各自保留手动摆位。
+- ⚡ 同节点导线自动汇流合并并标注分叉圆点，不同网络交叉处用半圆拱桥区分，任意角度旋转不再压线穿机身。
 
 ## [2026-12-23](/changelog/2026-12-23)
 
