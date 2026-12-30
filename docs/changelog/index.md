@@ -19,6 +19,7 @@ import Link from '@docusaurus/Link';
 ## [2026-12-30](/changelog/2026-12-30)
 
 - ✨ [电路画板](https://edu.oscarstudio.cn/%E7%94%B5%E8%B7%AF%E7%94%BB%E6%9D%BF/)支持直流仿真，点击开关或拖动滑片即可观察电流动画、灯泡亮度和电表读数。重绘了 10 种实物器材，实物图采用立体导线，电路图改为深底白线，支持拖放接线与单端改接。
+- ✨ [科学计算器](https://tools.oscarstudio.cn/scientific-calculator/)加入实用工具集，与教学工具站里同款实现，自动配对括号、实时预览、支持角度制与计算历史，全部本地运行。
 
 ## [2026-12-23](/changelog/2026-12-23)
 
