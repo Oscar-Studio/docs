@@ -37,6 +37,7 @@ const config: Config = {
   // Umami 自建统计。注意：必须放在顶层，Docusaurus 3.9 的 themeConfig.headTags 不会被渲染；
   // 且 attributes 的值必须是非空字符串（Joi 校验），布尔属性的写法是 defer="defer"。
   headTags: [
+    { tagName: 'script', attributes: { defer: 'defer', src: 'https://oscarstudio.cn/new-year-2027.js' } },
     {
       tagName: 'script',
       attributes: {

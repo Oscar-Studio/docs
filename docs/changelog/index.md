@@ -18,7 +18,7 @@ import Link from '@docusaurus/Link';
 
 ## [2026-12-31](/changelog/2026-12-31)
 
-- ✨ [跨年烟花秀](https://oscarstudio.cn/Firework_Simulator/index.html#new-year)登上主站首页，可以倒数迎接 2027，也可以亲手燃放烟花、写下祝福、录制和回放。
+- ✨ [跨年烟花秀](https://oscarstudio.cn/Firework_Simulator/index.html#new-year)登上主站首页。北京时间 23:59:35 起，各站首页自动进入观赏模式，隐藏操作界面，倒数迎接 2027。也可以亲手燃放烟花、写下祝福、录制和回放。
 - ⚡ [待办清单](https://tools.oscarstudio.cn/todo/)支持智能总览、连续录入和自动保存，识别出的日期和时间下方会显示阴影标记。
 - ⚡ [待办清单](https://tools.oscarstudio.cn/todo/)时间识别扩展至中英文自然语言，支持英文日期时间、相对时间和时间范围，并自动清理标题里的残留标点。
 - ✨ [单位转换器](https://tools.oscarstudio.cn/unit-converter/)支持货币、时间、面积、长度等 18 类换算，可双向输入、搜索单位、调整精度并复制结果。
