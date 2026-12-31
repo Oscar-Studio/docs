@@ -19,6 +19,7 @@ import Link from '@docusaurus/Link';
 ## [2026-12-31](/changelog/2026-12-31)
 
 - ⚡ [待办清单](https://tools.oscarstudio.cn/todo/)支持智能总览、连续录入和自动保存，识别出的日期和时间下方会显示阴影标记。
+- ⚡ [待办清单](https://tools.oscarstudio.cn/todo/)时间识别扩展至中英文自然语言，支持英文日期时间、相对时间和时间范围，并自动清理标题里的残留标点。
 - ✨ [单位转换器](https://tools.oscarstudio.cn/unit-converter/)支持货币、时间、面积、长度等 18 类换算，可双向输入、搜索单位、调整精度并复制结果。
 
 ## [2026-12-30](/changelog/2026-12-30)
