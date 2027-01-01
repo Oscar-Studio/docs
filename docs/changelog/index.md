@@ -19,6 +19,7 @@ import Link from '@docusaurus/Link';
 ## [2027-01-01](/changelog/2027-01-01)
 
 - ⚡ [电路画板](https://edu.oscarstudio.cn/%E7%94%B5%E8%B7%AF%E7%94%BB%E6%9D%BF/)优化两种视图的自动排布，电路图的并联支路向上展开，实物图的导线只在接线柱上汇合。
+- 🐛 [电路画板](https://edu.oscarstudio.cn/%E7%94%B5%E8%B7%AF%E7%94%BB%E6%9D%BF/)修复从元件库拖入的元件落在其他元件附近时拖不动、松手弹回的问题；元件贴近画布顶部时悬浮工具条不再遮挡拖动。
 
 ## [2026-12-31](/changelog/2026-12-31)
 
