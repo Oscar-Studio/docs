@@ -13,8 +13,12 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2026-12-31">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2027-01-01">查看最新</Link>
 </div>
+
+## [2027-01-01](/changelog/2027-01-01)
+
+- ⚡ [电路画板](https://edu.oscarstudio.cn/%E7%94%B5%E8%B7%AF%E7%94%BB%E6%9D%BF/)优化两种视图的自动排布，电路图的并联支路向上展开，实物图的导线只在接线柱上汇合。
 
 ## [2026-12-31](/changelog/2026-12-31)
 
