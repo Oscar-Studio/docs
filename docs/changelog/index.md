@@ -13,8 +13,14 @@ import Link from '@docusaurus/Link';
 按发布日期倒序记录所有可感知的产品变更。点击日期查看当天完整记录。
 
 <div style={{display: "flex", gap: "0.5rem", margin: "1rem 0 2rem", flexWrap: "wrap"}}>
-  <Link className="button button--primary button--lg" to="/changelog/2027-01-01">查看最新</Link>
+  <Link className="button button--primary button--lg" to="/changelog/2027-01-02">查看最新</Link>
 </div>
+
+## [2027-01-02](/changelog/2027-01-02)
+
+- ✨ [待办清单](https://tools.oscarstudio.cn/todo/)可从主任务或子任务直接开始专注，查看实际投入与预计时长。
+- ⚡ [番茄钟](https://edu.oscarstudio.cn/%E7%95%AA%E8%8C%84%E9%92%9F/)到点后自动转为正计时，按实际专注时长安排短休息和长休息。
+- ✨ [番茄钟](https://edu.oscarstudio.cn/%E7%95%AA%E8%8C%84%E9%92%9F/)支持跨设备接续计时，离线记录联网后自动补传。
 
 ## [2027-01-01](/changelog/2027-01-01)
 
